@@ -12,3 +12,9 @@ greeting string for a given name.
 ```bash
 python3 greet.py
 ```
+
+## Tests
+
+```bash
+python3 -m unittest test_greet.py
+```
